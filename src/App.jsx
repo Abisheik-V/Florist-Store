@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import Index from './components/Index.jsx'
 import Bouquets from './components/Bouquets.jsx'
 import Services from './components/Services.jsx'
@@ -31,7 +31,7 @@ function App() {
   }
 
   return (
-    <BrowserRouter basename="/Florist-Store">
+    <HashRouter>
       <Routes>
         <Route path="/" element={<Index onAddToCart={handleAddToCart} />} />
         <Route path="/bouquets" element={<Bouquets onAddToCart={handleAddToCart} />} />
@@ -48,7 +48,7 @@ function App() {
         />
         <Route path="/login" element={<Login />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
