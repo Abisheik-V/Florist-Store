@@ -1,0 +1,371 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.florist-page {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #2f2a2a;
+  background-color: #fffdfc;
+}
+
+.florist-header {
+  position: relative;
+  z-index: 10;
+}
+
+.florist-navbar {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+/* Main content width: use a centered container that scales nicely on large screens */
+.florist-page .container {
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.florist-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.04em;
+  color: #2f2a2a !important;
+}
+
+.florist-nav-links .nav-link {
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding-inline: 0.9rem;
+}
+
+.florist-nav-links .nav-link:hover {
+  color: #e46c7b;
+}
+
+.florist-hero {
+  padding: 5rem 0 4rem;
+  background: radial-gradient(circle at top left, #ffe8f0 0, transparent 55%),
+    radial-gradient(circle at bottom right, #e3f8ff 0, transparent 60%),
+    #fffdfc;
+}
+
+.hero-tagline {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  color: #e46c7b;
+  margin-bottom: 0.9rem;
+}
+
+.hero-title {
+  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.hero-title span {
+  color: #e46c7b;
+}
+
+.hero-subtitle {
+  font-size: 0.98rem;
+  max-width: 28rem;
+  color: #6a5b5b;
+}
+
+.hero-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero-btn-main {
+  background: #e46c7b;
+  border-color: #e46c7b;
+}
+
+.hero-btn-main:hover {
+  background: #cc5c6a;
+  border-color: #cc5c6a;
+}
+
+.hero-btn-secondary {
+  border-color: #e4c3cf;
+  color: #2f2a2a;
+}
+
+.hero-meta {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-size: 0.8rem;
+  color: #7a6b6b;
+}
+
+.hero-meta strong {
+  display: block;
+  font-size: 1rem;
+  color: #2f2a2a;
+}
+
+.hero-side-panel {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  padding: 1.5rem 1.4rem;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
+  font-size: 0.9rem;
+}
+
+.hero-side-panel h5 {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.hero-side-panel ul {
+  padding-left: 1.1rem;
+  margin: 0;
+  color: #6a5b5b;
+}
+
+.hero-side-panel li + li {
+  margin-top: 0.25rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-light {
+  background-color: #fffdfc;
+}
+
+.section-contrast {
+  background-color: #fff3f7;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 32rem;
+  margin: 0 auto 2.5rem;
+}
+
+.section-header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-header p {
+  color: #7a6b6b;
+  font-size: 0.95rem;
+}
+
+.florist-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.07);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.florist-card-image {
+  width: 100%;
+  padding-top: 75%;
+  background-size: cover;
+  background-position: center;
+}
+
+.florist-card-body {
+  padding: 1.2rem 1.3rem 1rem;
+  flex: 1;
+}
+
+.florist-card-body h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+}
+
+.florist-card-body p {
+  font-size: 0.9rem;
+  color: #7a6b6b;
+}
+
+.florist-card-footer {
+  padding: 0 1.3rem 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.price {
+  font-weight: 600;
+  color: #2f2a2a;
+}
+
+.florist-about .about-list {
+  padding-left: 1.2rem;
+  margin-top: 1rem;
+  color: #6a5b5b;
+  font-size: 0.95rem;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.about-grid-item {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  font-size: 0.9rem;
+}
+
+.about-grid-item h3 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.service-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.4rem 1.3rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+  font-size: 0.9rem;
+}
+
+.service-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+}
+
+.florist-testimonials .testimonial-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.4rem 1.3rem;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+  font-size: 0.9rem;
+  height: 100%;
+}
+
+.testimonial-card p {
+  color: #6a5b5b;
+}
+
+.testimonial-name {
+  display: block;
+  margin-top: 0.6rem;
+  font-weight: 600;
+}
+
+.florist-newsletter .newsletter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.florist-footer {
+  background: #1f1a1a;
+  color: #f9f3f2;
+  padding: 3rem 0 1.8rem;
+}
+
+.footer-main {
+  margin-bottom: 2rem;
+}
+
+.footer-brand {
+  font-size: 1.3rem;
+  margin-bottom: 0.6rem;
+}
+
+.footer-column h5 {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.footer-column p {
+  font-size: 0.9rem;
+  color: #d9cccb;
+}
+
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.footer-social a {
+  font-size: 0.9rem;
+  color: #f9f3f2;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  color: #ffd1da;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.footer-links-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.footer-links-inline a {
+  color: #f9f3f2;
+  text-decoration: none;
+}
+
+.footer-links-inline a:hover {
+  color: #ffd1da;
+}
+
+.modal-backdrop-custom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+}
+
+.modal-dialog-custom {
+  max-width: 520px;
+  width: 90%;
+}
+
+.modal-dialog-custom .service-card {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
